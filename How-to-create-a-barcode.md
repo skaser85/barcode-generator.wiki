@@ -4,7 +4,8 @@ The initial purpose of this barcode generator was to create location barcodes fo
 
 1. Type in the human-readable text into the Barcode Text field.
 1. Select a background and foreground color.
-> **Note:** The foreground color will be the color of the actual barcode (it's defaulted to black).
+
+    > **Note:** The foreground color will be the color of the actual barcode (it's defaulted to black).
 1. If you would like an arrow to appear in the bottom right corner of the final barcode, select one of the directions in the arrows box.  If you do not wish to have an arrow, leave the "X" selected.
 1. You can change the dimensions of the barcode using the Width and Height boxes.  The numbers in the boxes represent the pixel dimensions.  There's no direct analog between pixels and real-world dimensions, but you can approximate it by thinking of every 100 pixels is equal to 1 inch.
 1. Click the _Make Barcode_ button to create the barcode.  This will activate the _Download Barcode_ and _Delete Barcode_ buttons.
